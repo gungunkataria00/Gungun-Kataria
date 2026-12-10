@@ -116,12 +116,10 @@ To start my career as a Data Analyst or Business Analyst, applying my technical,
 
 I'm open to internships, entry-level roles, brand collaborations, and data projects. Feel free to reach out!
 
-- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_LINKEDIN)
-- 📧 Email: YOUR_EMAIL
-- 📸 Instagram: [@YOUR_INSTAGRAM](https://www.instagram.com/YOUR_INSTAGRAM)
-- 🐙 GitHub: [github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-
----
+- 💼 LinkedIn: https://www.linkedin.com/in/gungun-kataria-45bb393a4?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- 📧 Email: gungunkataria00@gmail.com
+- 📸 Instagram:https://www.instagram.com/___gungunkataria?cnvx=b3VwZ2VsNXUzamI3&utm_source=qr
+- 🐙 GitHub:https://github.com/gungunkataria00/Gungun-Kataria
 
 <p align="center">
   <b><i>"Turning Data into Insights, and Insights into Decisions."</i></b>
