@@ -75,7 +75,7 @@ I'm a recent graduate with a strong interest in **Data Analytics, Business Analy
 
 I create authentic, relatable user-generated content that helps brands connect with their audience.
 
-- 📱 Short-form videos (Reels, TikTok-style, Shorts)
+- 📱 Short-form videos (Reels, Shorts)
 - 🛍️ Product reviews, unboxings, and demos
 - 🎙️ Testimonial and "day in my life" style content
 - ✍️ Scripts, hooks, and captions designed for engagement
